@@ -1,3 +1,5 @@
+> **Draft:** this describes the profile after my backend curriculum is finished. Much of it is not built yet.
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:191724,50:31748f,100:c4a7e7&height=200&section=header&text=Rahul%20Nayak&fontSize=56&fontColor=e0def4&animation=fadeIn&fontAlignY=36&desc=Backend%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%20Infrastructure&descAlignY=58&descSize=18" width="100%" alt="Rahul Nayak" />
@@ -16,8 +18,9 @@ I am a Computer Science undergraduate at **NIT Rourkela** (B.Tech, class of 2029
 
 I learn by building production-style systems end to end, with particular attention to how they behave under failure: delivery guarantees, retries, idempotency, leases, and crash recovery. Significant design decisions in my projects are recorded as Architecture Decision Records, documenting the alternatives considered and the trade-offs accepted.
 
+- Built **Sendwright**, a multi-tenant webhook delivery platform in TypeScript
+- Built a **distributed CI execution platform** in Go
 - Currently building **Helmrun**, a distributed platform for executing AI agents reliably
-- Designing **Tessera**, a distributed video processing pipeline
 - Practising data structures and algorithms consistently alongside project work
 
 ---
@@ -25,6 +28,40 @@ I learn by building production-style systems end to end, with particular attenti
 ### Featured Projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### Sendwright &nbsp;<sub>`Webhook delivery platform`</sub>
+
+A multi-tenant service that accepts events and delivers them to customer endpoints, built so that accepted events survive crashes and failed deliveries can be inspected and replayed.
+
+**Architecture highlights**
+- Idempotent ingestion and a transactional outbox to Amazon SQS
+- Leases, fencing and reconciliation for crash recovery
+- Retries with backoff and jitter, dead-letter handling, manual replay
+- HMAC-signed requests and SSRF-hardened delivery
+- Per-tenant and per-endpoint rate limits
+
+`TypeScript` `Express` `PostgreSQL` `Redis` `SQS` `AWS`
+
+</td>
+<td width="50%" valign="top">
+
+#### Distributed CI Execution Platform &nbsp;<sub>`Go`</sub>
+
+A CI system of cooperating services that turns repository events into pipeline runs and executes trusted workloads in containers.
+
+**Architecture highlights**
+- GitHub App triggers and YAML pipelines validated as a DAG
+- Custom scheduler with PostgreSQL leases and fencing
+- Docker and Kubernetes Job runners with BuildKit caching
+- Durable logs streamed over WebSockets, artifacts in S3
+- GitOps deployment with Argo CD and OpenTelemetry tracing
+
+`Go` `gRPC` `PostgreSQL` `Kubernetes` `Argo CD` `S3`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -44,7 +81,7 @@ A distributed platform for executing AI agents, featuring asynchronous schedulin
 </td>
 <td width="50%" valign="top">
 
-#### [Tessera](https://github.com/prometheus-97/Tessera) &nbsp;<sub>`Design phase`</sub>
+#### Tessera &nbsp;<sub>`Design phase`</sub>
 
 A distributed video processing platform that accepts large uploads, transcodes them into multiple quality levels, and prepares them for reliable streaming through horizontally scalable background workers.
 
@@ -62,23 +99,50 @@ A distributed video processing platform that accepts large uploads, transcodes t
 
 ---
 
+### Systems Labs
+
+Smaller builds, each focused on one failure-prone problem.
+
+| Lab | Focus |
+|---|---|
+| HTTP/1.1 server over raw TCP | Incremental parsing, framing, limits, timeouts |
+| Reservation system | Transactions, locking, no overselling under concurrency |
+| Distributed rate limiter | Atomic Redis Lua scripts across multiple instances |
+| Reliable job processor | Outbox, retries, leases, fencing, crash recovery |
+
+---
+
 ### Tech Stack
 
 <div align="center">
 
 **Languages and Runtime**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,nodejs&theme=dark" alt="TypeScript, JavaScript, Node.js" />
+<img src="https://skillicons.dev/icons?i=ts,go,js,nodejs&theme=dark" alt="TypeScript, Go, JavaScript, Node.js" />
 
 **Backend and Data**<br/>
-<img src="https://skillicons.dev/icons?i=express,nextjs,postgres,redis&theme=dark" alt="Express, Next.js, PostgreSQL, Redis" />
+<img src="https://skillicons.dev/icons?i=express,nextjs,postgres,redis,kafka,rabbitmq&theme=dark" alt="Express, Next.js, PostgreSQL, Redis, Kafka, RabbitMQ" />
 
-**DevOps and Tooling**<br/>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,vitest,git,linux,pnpm&theme=dark" alt="Docker, GitHub Actions, Vitest, Git, Linux, pnpm" />
+**Cloud and Infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,githubactions,linux,cloudflare&theme=dark" alt="Docker, Kubernetes, AWS, Terraform, GitHub Actions, Linux, Cloudflare" />
 
-**Currently Learning**<br/>
-<img src="https://skillicons.dev/icons?i=kubernetes,aws,terraform,prometheus,grafana&theme=dark" alt="Kubernetes, AWS, Terraform, Prometheus, Grafana" />
+**Observability, Testing and Tooling**<br/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,vitest,git,pnpm&theme=dark" alt="Prometheus, Grafana, Vitest, Git, pnpm" />
+
+`SQS` `gRPC` `Protobuf` `Kysely` `sqlc` `Helm` `Argo CD` `KEDA` `OpenTelemetry` `Testcontainers` `Playwright` `k6`
+
+**Explored in labs**<br/>
+`etcd` `Raft` `Temporal` `Debezium` `Elasticsearch`
 
 </div>
+
+---
+
+### How I Build
+
+- Invariants and failure cases are written down before the code
+- Correctness is tested against real dependencies, including concurrency and process-kill tests
+- Performance claims come from reproducible benchmarks, with their limits stated
+- Design decisions are recorded as Architecture Decision Records
 
 ---
 
