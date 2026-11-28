@@ -146,7 +146,7 @@ Smaller builds, each focused on one failure-prone problem.
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=redis&theme=dark" height="48" alt="Redis" /><br/><sub>Redis</sub></td>
 <td align="center" width="96"><img src="https://github.com/kysely-org.png?size=96" height="48" alt="Kysely" /><br/><sub>Kysely</sub></td>
 <td align="center" width="96"><img src="https://github.com/sqlc-dev.png?size=96" height="48" alt="sqlc" /><br/><sub>sqlc</sub></td>
-<td align="center" width="96"><img src="https://api.iconify.design/logos/aws-s3.svg" height="48" alt="Amazon S3" /><br/><sub>Amazon S3</sub></td>
+<td align="center" width="96"><img src="https://api.iconify.design/logos/aws-s3.svg" width="48" height="48" alt="Amazon S3" /><br/><sub>Amazon S3</sub></td>
 </tr>
 </table>
 
@@ -156,7 +156,7 @@ Smaller builds, each focused on one failure-prone problem.
 <tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kafka&theme=dark" height="48" alt="Kafka" /><br/><sub>Kafka</sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" height="48" alt="RabbitMQ" /><br/><sub>RabbitMQ</sub></td>
-<td align="center" width="96"><img src="https://api.iconify.design/logos/aws-sqs.svg" height="48" alt="Amazon SQS" /><br/><sub>Amazon SQS</sub></td>
+<td align="center" width="96"><img src="https://api.iconify.design/logos/aws-sqs.svg" width="48" height="48" alt="Amazon SQS" /><br/><sub>Amazon SQS</sub></td>
 </tr>
 </table>
 
@@ -200,7 +200,7 @@ Smaller builds, each focused on one failure-prone problem.
 <tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vitest&theme=dark" height="48" alt="Vitest" /><br/><sub>Vitest</sub></td>
 <td align="center" width="96"><img src="https://github.com/testcontainers.png?size=96" height="48" alt="Testcontainers" /><br/><sub>Testcontainers</sub></td>
-<td align="center" width="96"><img src="https://api.iconify.design/logos/playwright.svg" height="48" alt="Playwright" /><br/><sub>Playwright</sub></td>
+<td align="center" width="96"><img src="https://api.iconify.design/logos/playwright.svg" width="48" height="48" alt="Playwright" /><br/><sub>Playwright</sub></td>
 <td align="center" width="96"><img src="https://github.com/k6io.png?size=96" height="48" alt="k6" /><br/><sub>k6</sub></td>
 </tr>
 </table>
