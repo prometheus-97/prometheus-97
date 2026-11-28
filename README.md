@@ -116,22 +116,115 @@ Smaller builds, each focused on one failure-prone problem.
 
 <div align="center">
 
-**Languages and Runtime**<br/>
-<img src="https://skillicons.dev/icons?i=ts,go,js,nodejs&theme=dark" alt="TypeScript, Go, JavaScript, Node.js" />
+**Languages and Runtime**
 
-**Backend and Data**<br/>
-<img src="https://skillicons.dev/icons?i=express,nextjs,postgres,redis,kafka,rabbitmq&theme=dark" alt="Express, Next.js, PostgreSQL, Redis, Kafka, RabbitMQ" />
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts&theme=dark" height="48" alt="TypeScript" /><br/><sub>TypeScript</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=go&theme=dark" height="48" alt="Go" /><br/><sub>Go</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=js&theme=dark" height="48" alt="JavaScript" /><br/><sub>JavaScript</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="48" alt="Node.js" /><br/><sub>Node.js</sub></td>
+</tr>
+</table>
 
-**Cloud and Infrastructure**<br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,githubactions,linux,cloudflare&theme=dark" alt="Docker, Kubernetes, AWS, Terraform, GitHub Actions, Linux, Cloudflare" />
+**Backend and APIs**
 
-**Observability, Testing and Tooling**<br/>
-<img src="https://skillicons.dev/icons?i=prometheus,grafana,vitest,git,pnpm&theme=dark" alt="Prometheus, Grafana, Vitest, Git, pnpm" />
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=express&theme=dark" height="48" alt="Express" /><br/><sub>Express</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="48" alt="Next.js" /><br/><sub>Next.js</sub></td>
+<td align="center" width="96"><img src="https://github.com/grpc.png?size=96" height="48" alt="gRPC" /><br/><sub>gRPC</sub></td>
+<td align="center" width="96"><img src="https://github.com/protocolbuffers.png?size=96" height="48" alt="Protobuf" /><br/><sub>Protobuf</sub></td>
+</tr>
+</table>
 
-`SQS` `gRPC` `Protobuf` `Kysely` `sqlc` `Helm` `Argo CD` `KEDA` `OpenTelemetry` `Testcontainers` `Playwright` `k6`
+**Databases and Storage**
 
-**Explored in labs**<br/>
-`etcd` `Raft` `Temporal` `Debezium` `Elasticsearch`
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="48" alt="PostgreSQL" /><br/><sub>PostgreSQL</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=redis&theme=dark" height="48" alt="Redis" /><br/><sub>Redis</sub></td>
+<td align="center" width="96"><img src="https://github.com/kysely-org.png?size=96" height="48" alt="Kysely" /><br/><sub>Kysely</sub></td>
+<td align="center" width="96"><img src="https://github.com/sqlc-dev.png?size=96" height="48" alt="sqlc" /><br/><sub>sqlc</sub></td>
+<td align="center" width="96"><img src="https://api.iconify.design/logos/aws-s3.svg" height="48" alt="Amazon S3" /><br/><sub>Amazon S3</sub></td>
+</tr>
+</table>
+
+**Messaging and Streaming**
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=kafka&theme=dark" height="48" alt="Kafka" /><br/><sub>Kafka</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" height="48" alt="RabbitMQ" /><br/><sub>RabbitMQ</sub></td>
+<td align="center" width="96"><img src="https://api.iconify.design/logos/aws-sqs.svg" height="48" alt="Amazon SQS" /><br/><sub>Amazon SQS</sub></td>
+</tr>
+</table>
+
+**Cloud and Infrastructure**
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws&theme=dark" height="48" alt="AWS" /><br/><sub>AWS</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker&theme=dark" height="48" alt="Docker" /><br/><sub>Docker</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" height="48" alt="Kubernetes" /><br/><sub>Kubernetes</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=terraform&theme=dark" height="48" alt="Terraform" /><br/><sub>Terraform</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux" /><br/><sub>Linux</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" height="48" alt="Cloudflare" /><br/><sub>Cloudflare</sub></td>
+</tr>
+</table>
+
+**Delivery and Scaling**
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="48" alt="GitHub Actions" /><br/><sub>GitHub Actions</sub></td>
+<td align="center" width="96"><img src="https://github.com/helm.png?size=96" height="48" alt="Helm" /><br/><sub>Helm</sub></td>
+<td align="center" width="96"><img src="https://github.com/argoproj.png?size=96" height="48" alt="Argo CD" /><br/><sub>Argo CD</sub></td>
+<td align="center" width="96"><img src="https://github.com/kedacore.png?size=96" height="48" alt="KEDA" /><br/><sub>KEDA</sub></td>
+</tr>
+</table>
+
+**Observability**
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=prometheus&theme=dark" height="48" alt="Prometheus" /><br/><sub>Prometheus</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" height="48" alt="Grafana" /><br/><sub>Grafana</sub></td>
+<td align="center" width="96"><img src="https://github.com/open-telemetry.png?size=96" height="48" alt="OpenTelemetry" /><br/><sub>OpenTelemetry</sub></td>
+</tr>
+</table>
+
+**Testing**
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=vitest&theme=dark" height="48" alt="Vitest" /><br/><sub>Vitest</sub></td>
+<td align="center" width="96"><img src="https://github.com/testcontainers.png?size=96" height="48" alt="Testcontainers" /><br/><sub>Testcontainers</sub></td>
+<td align="center" width="96"><img src="https://api.iconify.design/logos/playwright.svg" height="48" alt="Playwright" /><br/><sub>Playwright</sub></td>
+<td align="center" width="96"><img src="https://github.com/k6io.png?size=96" height="48" alt="k6" /><br/><sub>k6</sub></td>
+</tr>
+</table>
+
+**Tooling**
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" alt="Git" /><br/><sub>Git</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=pnpm&theme=dark" height="48" alt="pnpm" /><br/><sub>pnpm</sub></td>
+</tr>
+</table>
+
+**Explored in Labs**
+
+<table>
+<tr>
+<td align="center" width="96"><img src="https://github.com/etcd-io.png?size=96" height="48" alt="etcd" /><br/><sub>etcd</sub></td>
+<td align="center" width="96"><img src="https://raft.github.io/logo/solo.svg" height="48" alt="Raft" /><br/><sub>Raft</sub></td>
+<td align="center" width="96"><img src="https://github.com/temporalio.png?size=96" height="48" alt="Temporal" /><br/><sub>Temporal</sub></td>
+<td align="center" width="96"><img src="https://github.com/debezium.png?size=96" height="48" alt="Debezium" /><br/><sub>Debezium</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=elasticsearch&theme=dark" height="48" alt="Elasticsearch" /><br/><sub>Elasticsearch</sub></td>
+</tr>
+</table>
 
 </div>
 
